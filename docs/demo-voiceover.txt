@@ -1,0 +1,13 @@
+If you run a support inbox, a lot of tickets start with the same product questions. Relay Desk finds the relevant docs and drafts a first reply.
+
+I'll add a ticket. This customer wants a workspace archive and asks whether it keeps comments from archived boards.
+
+The manual covers the download. It doesn't say whether those comments are included. The draft gives the download steps and says we'll follow up about the rest. At forty percent, the bot holds the reply. The ledger shows the triage and hold. Nothing has gone to the outbox.
+
+I can edit the draft, reject it, or approve it as written. I'll approve this one.
+
+The ledger records who approved it, then shows one simulated delivery. That's the same reply I just approved.
+
+In Kiro, the spec spells out when a reply must be held. The task hook runs the local checks, and the steering file keeps tickets synthetic and delivery simulated.
+
+I'm looking up the same ticket with Kiro's ledger tool. It reads back the triage, the hold, the approval, and the single delivery.
